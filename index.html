@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geography Challenge — Kuis Geografi 50 Soal</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="app-container">
+    <!-- HALAMAN UTAMA -->
+    <section id="home-screen" class="screen active">
+      <div class="badge">EDISI 50 SOAL</div>
+      <h1 class="game-title">GEOGRAPHY <span>CHALLENGE</span></h1>
+      <p class="game-desc">
+        Uji wawasan geografi kamu dengan menebak nama <strong>provinsi</strong>,
+        <strong>ibu kota</strong>, dan <strong>negara</strong> dari Indonesia hingga dunia!
+      </p>
+
+      <div class="btn-group">
+        <button id="btn-start" class="btn btn-primary">Mulai Main</button>
+        <button id="btn-instructions" class="btn btn-secondary">Instruksi</button>
+      </div>
+    </section>
+
+    <!-- HALAMAN INSTRUKSI -->
+    <section id="instruction-screen" class="screen">
+      <h2>Cara Bermain</h2>
+      <ul class="instruction-list">
+        <li>Terdapat <strong>50 soal</strong> geografi (provinsi, ibu kota, dan negara).</li>
+        <li>Setiap jawaban benar bernilai <strong>+2 poin</strong> (total skor maksimal <strong>100</strong>).</li>
+        <li>Pilih salah satu dari 4 opsi jawaban lalu klik <strong>Soal Berikutnya</strong>.</li>
+        <li>Langsung lihat <strong>feedback benar/salah</strong> beserta penjelasan singkat.</li>
+        <li>Di akhir permainan akan muncul skor akhir, akurasi, dan tombol <strong>Main Kembali</strong>.</li>
+      </ul>
+      <div class="btn-group">
+        <button id="btn-back-home" class="btn btn-primary">Kembali ke Menu</button>
+      </div>
+    </section>
+
+    <!-- HALAMAN PERMAINAN -->
+    <section id="quiz-screen" class="screen">
+      <div class="top-bar">
+        <div class="stat-box">
+          <span>Soal</span>
+          <strong id="question-counter">1 / 50</strong>
+        </div>
+        <div class="stat-box">
+          <span>Kategori</span>
+          <strong id="question-category">Ibu Kota</strong>
+        </div>
+        <div class="stat-box score-box">
+          <span>Skor</span>
+          <strong id="score-display">0</strong>
+        </div>
+      </div>
+
+      <div class="progress-wrapper">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+
+      <article class="question-card">
+        <p id="question-text" class="question-text">Memuat soal...</p>
+        <div id="options-container" class="options-grid"></div>
+      </article>
+
+      <div id="feedback-box" class="feedback-box hidden">
+        <p id="feedback-title" class="feedback-title"></p>
+        <p id="feedback-detail" class="feedback-detail"></p>
+      </div>
+
+      <div class="action-bar">
+        <button id="btn-quit" class="btn btn-outline">Keluar</button>
+        <button id="btn-next" class="btn btn-primary" disabled>Soal Berikutnya</button>
+      </div>
+    </section>
+
+    <!-- HALAMAN HASIL AKHIR -->
+    <section id="result-screen" class="screen">
+      <div class="badge">HASIL AKHIR</div>
+      <h2>Permainan Selesai!</h2>
+      <div class="result-score-card">
+        <p class="result-label">Skor Kamu</p>
+        <p id="final-score" class="final-score">0</p>
+        <p id="result-summary" class="result-summary">0 dari 50 soal benar</p>
+        <p id="result-rank" class="result-rank"></p>
+      </div>
+
+      <div class="btn-group">
+        <button id="btn-restart" class="btn btn-primary">Main Kembali</button>
+        <button id="btn-result-home" class="btn btn-secondary">Halaman Utama</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
